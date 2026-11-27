@@ -47,7 +47,7 @@ Here are some of my selected projects. I’m gradually adding more business inte
 ## 🌱 How You Can Help
 
 - 🌍 Feel free to open an issue or submit a pull request if you’d like to collaborate on one of my projects.
-- 🤝 Connect with me on [LinkedIn](www.linkedin.com/in/reza-moghadam-954a97290/).
+- 🤝 Connect with me on [LinkedIn](https://www.linkedin.com/in/reza-moghadam-954a97290/).
 
 ---
 
@@ -57,4 +57,4 @@ Here are some of my selected projects. I’m gradually adding more business inte
 
 در این پروفایل، پروژه‌هایی در حوزه‌ی **SQL Server، انبار داده، ETL، مدل‌سازی ابعادی، SSAS Tabular، DAX و Power BI** به‌تدریج اضافه می‌کنم. در کنار آن، تعدادی از پروژه‌های پایتون، تحلیل داده و معامله‌گری الگوریتمی‌ام را هم نگه داشته‌ام.
 
-برای همکاری یا گفت‌وگو می‌توانید از طریق [لینکدین](/www.linkedin.com/in/reza-moghadam-954a97290) با من در ارتباط باشید.
+برای همکاری یا گفت‌وگو می‌توانید از طریق [لینکدین](https://www.linkedin.com/in/reza-moghadam-954a97290/) با من در ارتباط باشید.
