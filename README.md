@@ -1,36 +1,60 @@
 # Hello, I'm Reza 👋
 
-Welcome to my GitHub! I'm a data enthusiast and machine learning developer from Iran. Here I share my projects in algorithmic trading, data analysis and Python tutorials.
+Welcome to my GitHub! I'm a **Business Intelligence (BI) Developer** focused on transforming data into reliable models, meaningful metrics, and actionable insights.
+
+Here I share BI and data projects, along with selected work in Python, analytics, and algorithmic trading. I'm gradually building this profile into a portfolio of end-to-end business intelligence solutions.
 
 ## 🧠 About Me
-- ⚙️ I have a background in engineering and a passion for turning data into actionable insights.
-- 📚 Currently learning advanced machine learning techniques and quantitative trading.
-- 🚀 I love collaborating on open source projects and sharing what I learn.
+
+- 📊 I work with data to support analysis, reporting, and better business decisions.
+- 🏗️ My BI experience includes SQL Server, T-SQL, SSIS, data warehousing, SSAS Tabular, DAX, and Power BI.
+- 🔄 I’m especially interested in dimensional modeling, ETL/ELT, semantic models, and data quality.
+- 🚀 I’m developing this GitHub portfolio over time with documented BI projects and practical examples.
 
 ## 🔧 Tech Stack
+
+### Business Intelligence & Data
+
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![SSIS](https://img.shields.io/badge/SSIS-217346?style=for-the-badge&logo=microsoft&logoColor=white)
+![SSAS Tabular](https://img.shields.io/badge/SSAS%20Tabular-217346?style=for-the-badge&logo=microsoft&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-4B6EAF?style=for-the-badge&logoColor=white)
+
+### Programming & Analytics
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 
 ## 🚀 Featured Projects
-Here are some of the repositories I'm most proud of:
+
+Here are some of my selected projects. I’m gradually adding more business intelligence work to this portfolio.
+
+- **BI Portfolio Projects** – End-to-end business intelligence projects covering data preparation, dimensional modeling, analytics, and reporting. *(More projects coming soon.)*
+- **pos_pyhon** – A Python point-of-sale application with web-service integration for Iran’s taxpayers system.
 - **Algorithmic_trading_tutorial** – A hands-on tutorial exploring algorithmic trading strategies using Python and backtesting.
-- **python_tutorial_cod** – A series of notebooks teaching the basics of Python programming.
-- **pos_pyhon** – A point‑of‑sale web application implemented with Python (به فارسی: سامانه فروشگاهی با زبان پایتون).
-- **kucoin_arbitrage** – Arbitrage trading bot on the KuCoin exchange.
-- **crypto_bot** – A simple trading bot for cryptocurrency markets.
+- **kucoin_arbitrage** – A project exploring triangular arbitrage on the KuCoin exchange.
+- **crypto_bot** – A cryptocurrency trading bot project.
+- **python_tutorial_cod** – Python tutorial notebooks and learning examples.
 
 ## 📈 GitHub Stats
+
 ![Reza's GitHub stats](https://github-readme-stats.vercel.app/api?username=Rezamoghadam8810&show_icons=true&theme=radical)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Rezamoghadam8810&layout=compact&theme=radical)
 
 ## 🌱 How You Can Help
-- 🌍 I'm always looking for collaborators! Feel free to open issues or submit pull requests to any of my projects.
-- 🤝 If you'd like to connect, you can find me on LinkedIn: [LinkedIn Profile](https://www.linkedin.com/in/reza-moghadam-348a55355/)
+
+- 🌍 Feel free to open an issue or submit a pull request if you’d like to collaborate on one of my projects.
+- 🤝 Connect with me on [LinkedIn](https://www.linkedin.com/in/reza-moghadam-348a55355/).
 
 ---
 
 ## 👋 سلام، خوش آمدید
-من رضا هستم و علاقه‌مند به یادگیری ماشین و تحلیل داده. در اینجا پروژه‌هایی مرتبط با آموزش پایتون، معاملات الگوریتمی و ربات‌های معاملاتی ارز دیجیتال را به‌اشتراک می‌گذارم. برای همکاری در پروژه‌ها یا گفت‌وگو خوشحال می‌شوم که با من در ارتباط باشید.
+
+من رضا هستم؛ توسعه‌دهنده‌ی هوش تجاری با تمرکز بر تبدیل داده به مدل‌های تحلیلی، شاخص‌های قابل‌اعتماد و گزارش‌های کاربردی.
+
+در این پروفایل، پروژه‌هایی در حوزه‌ی **SQL Server، انبار داده، ETL، مدل‌سازی ابعادی، SSAS Tabular، DAX و Power BI** به‌تدریج اضافه می‌کنم. در کنار آن، تعدادی از پروژه‌های پایتون، تحلیل داده و معامله‌گری الگوریتمی‌ام را هم نگه داشته‌ام.
+
+برای همکاری یا گفت‌وگو می‌توانید از طریق [لینکدین](www.linkedin.com/in/reza-moghadam-954a97290) با من در ارتباط باشید.
