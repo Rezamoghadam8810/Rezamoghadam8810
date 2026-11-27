@@ -47,7 +47,7 @@ Here are some of my selected projects. I’m gradually adding more business inte
 ## 🌱 How You Can Help
 
 - 🌍 Feel free to open an issue or submit a pull request if you’d like to collaborate on one of my projects.
-- 🤝 Connect with me on [LinkedIn](https://www.linkedin.com/in/reza-moghadam-348a55355/).
+- 🤝 Connect with me on [LinkedIn](www.linkedin.com/in/reza-moghadam-954a97290).
 
 ---
 
